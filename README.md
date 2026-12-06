@@ -1,57 +1,18 @@
-# Zyrex Exploit
+# 💫 About Me:
+# Zyrex Exploit<br><br>**Web Developer** · Building and shipping small, working projects with HTML, JavaScript, and Python.<br><br>I learn by building. My focus right now is strengthening front-end and backend fundamentals and growing toward full-stack development, one shipped project at a time.<br><br>---<br><br>## Projects<br><br>| Project | What it is | Stack | Links |<br>|---|---|---|---|<br>| **WarnetKu** | 2D pixel-art internet cafe management game | React, Vite | [Live](#) · [Repo](#) |<br>| **Aurum Billiards** | 8-ball billiards game in a single HTML file | HTML, CSS, JavaScript | [Live](#) · [Repo](#) |<br>| **Zyrex Exploit Mission Log** | Space-themed personal portfolio site | HTML, CSS, JavaScript | [Live](#) · [Repo](#) |<br>| **ZYX EXPLOIT** | Developer toolkit and cybersecurity learning website | HTML, JavaScript | [Live](#) · [Repo](#) |<br><br>---<br><br>## Tech Stack<br><br>**Frontend**<br><br>![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)<br><br>**Backend**<br><br>![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)<br><br>**Databases**<br><br>![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)<br><br>**Deployment**<br><br>![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)<br><br>**Version Control**<br><br>![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)<br><br>---<br><br>## Currently Working On<br><br>- Improving front-end structure and code quality<br>- Writing backend logic with Python and connecting it to a database<br>- Shipping a new small project regularly<br><br>---<br><br>## Connect<br><br>[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/zyxiea2)<br>[![TikTok](https://img.shields.io/badge/TikTok-000000?logo=tiktok&logoColor=white)](https://tiktok.com/@zyxiea2)<br>[![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@Zyx_Real)<br>[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zyrexiter@gmail.com)<br>
 
-**Web Developer** · Building and shipping small, working projects with HTML, JavaScript, and Python.
 
-I learn by building. My focus right now is strengthening front-end and backend fundamentals and growing toward full-stack development, one shipped project at a time.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/zyxiea2) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@zyxiea2) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Zyx_Real) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zyrexiter@gmail.com) 
 
----
-
-## Projects
-
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **WarnetKu** | 2D pixel-art internet cafe management game | React, Vite | [Live](#) · [Repo](#) |
-| **Aurum Billiards** | 8-ball billiards game in a single HTML file | HTML, CSS, JavaScript | [Live](#) · [Repo](#) |
-| **Zyrex Exploit Mission Log** | Space-themed personal portfolio site | HTML, CSS, JavaScript | [Live](#) · [Repo](#) |
-| **ZYX EXPLOIT** | Developer toolkit and cybersecurity learning website | HTML, JavaScript | [Live](#) · [Repo](#) |
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=zyrexiter-dev&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=zyrexiter-dev&theme=codeSTACKr&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=zyrexiter-dev&theme=codeSTACKr&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=zyrexiter-dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-**Backend**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-**Databases**
-
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-**Deployment**
-
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-
-**Version Control**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-
----
-
-## Currently Working On
-
-- Improving front-end structure and code quality
-- Writing backend logic with Python and connecting it to a database
-- Shipping a new small project regularly
-
----
-
-## Connect
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/zyxiea2)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?logo=tiktok&logoColor=white)](https://tiktok.com/@zyxiea2)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@Zyx_Real)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zyrexiter@gmail.com)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
