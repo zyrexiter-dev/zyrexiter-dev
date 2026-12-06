@@ -1,5 +1,13 @@
 # 💫 About Me:
-## About<br>I'm a web developer who learns by building real projects. I build web interfaces with HTML5 and JavaScript and write backend logic and scripts with Python. I connect my applications to databases such as Supabase, MySQL, and Firebase, and publish them online through Vercel and Render. I manage my code and project history with Git, GitHub, and GitLab. Right now I'm strengthening my front-end and backend fundamentals and shipping small working projects regularly, with the goal of growing into a full-stack developer.
+I'm a web developer who learns by building real projects.
+
+- 🖥️ **Frontend:** building web interfaces with HTML5 and JavaScript
+- ⚙️ **Backend:** writing logic and scripts with Python
+- 🗄️ **Databases:** connecting apps to Supabase, MySQL, and Firebase
+- 🚀 **Deployment:** publishing projects online with Vercel and Render
+- 🔧 **Version control:** managing code and project history with Git, GitHub, and GitLab
+
+Right now I'm strengthening my front-end and backend fundamentals and shipping small working projects regularly, with the goal of growing into a full-stack developer.
 
 
 ## 🌐 Socials:
