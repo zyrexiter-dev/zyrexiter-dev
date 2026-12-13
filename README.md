@@ -10,14 +10,11 @@
 <img src="https://img.shields.io/github/stars/zyrexiter-dev?style=for-the-badge&color=00f7ff&logo=github" alt="Stars" />
 </div>
 
-## 🧰 Tech Stack
 
 <div align="center">
 <img width="100%" alt="Tech stack" src="https://raw.githubusercontent.com/zyrexiter-dev/zyrexiter-dev/main/skills.svg" />
 </div>
 
-
-## 📊 GitHub Stats
 
 <div align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=zyrexiter-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Stats" />
@@ -26,7 +23,6 @@
 <img src="https://streak-stats.demolab.com?user=zyrexiter-dev&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
 </div>
 
-## 🏙️ Micro City (live, penduduknya jalan sendiri)
 
 <div align="center">
 <img width="100%" src="https://raw.githubusercontent.com/zyrexiter-dev/zyrexiter-dev/main/city.svg" alt="Zyrex Micro City" />
@@ -40,7 +36,6 @@
 <summary>🔍 Butuh hint? (spoiler!)</summary>
 <br/>
 
-## 🏆 Trophies
 
 <div align="center">
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=zyrexiter-dev&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
@@ -48,7 +43,6 @@
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the day" />
 </div>
 
----
 
 <div align="center">
 <img width="100%" alt="Connect" src="https://raw.githubusercontent.com/zyrexiter-dev/zyrexiter-dev/main/header.svg" />
