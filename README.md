@@ -1,4 +1,3 @@
-<!-- 🥚 psst... kalau lu baca ini, lu emang developer sejati. Kota ini nyimpen beberapa rahasia. -->
 <div align="center">
 <img width="100%" alt="Zyrex Exploit" src="https://raw.githubusercontent.com/zyrexiter-dev/zyrexiter-dev/main/hero.svg" />
 <br/>
@@ -10,21 +9,6 @@
 <img src="https://img.shields.io/github/followers/zyrexiter-dev?style=for-the-badge&color=00f7ff&logo=github" alt="Followers" />
 <img src="https://img.shields.io/github/stars/zyrexiter-dev?style=for-the-badge&color=00f7ff&logo=github" alt="Stars" />
 </div>
-
-
-## 👾 About Me
-
-<details open>
-<summary><b>Klik buat buka / tutup</b></summary>
-<br/>
-
-- 🔭 Lagi ngerjain: *isi project lu di sini*
-- 🌱 Lagi belajar: *isi teknologi yang lagi dipelajari*
-- 💬 Tanya aku soal: *isi topik keahlian lu*
-- ⚡ Fun fact: *isi fun fact lu*
-
-</details>
-
 
 ## 🧰 Tech Stack
 
@@ -41,13 +25,6 @@
 <br/>
 <img src="https://streak-stats.demolab.com?user=zyrexiter-dev&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
 </div>
-
-### 📈 Activity Graph
-
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zyrexiter-dev&theme=react-dark&hide_border=true&bg_color=0d1117&color=00f7ff&line=00f7ff&point=ffffff" alt="Activity graph" />
-</div>
-
 
 ## 🏙️ Micro City (live, penduduknya jalan sendiri)
 
